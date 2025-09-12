@@ -1,5 +1,10 @@
 # GuessPhrase Shared
 
-Contains types and schemas used in both frontend and backend repositories.
+Contains types and Zod schemas used in both frontend and backend applications.
 
-Zod is used for schema validation.
+### Workflow when updating package:
+- Increment version number in **package.json**
+- run ```npm install```
+- run ```npm run build```
+- run ```npm publish```
+- Push changes to Github
