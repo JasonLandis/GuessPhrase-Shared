@@ -3,8 +3,6 @@
 Contains types and Zod schemas used in both frontend and backend applications.
 
 ### Workflow when updating package:
-- Increment version number in **package.json**
-- run ```npm install```
-- run ```npm run build```
-- run ```npm publish```
-- Push changes to Github
+- Increment version number in **package.json** by running ```npm version patch```
+- Push changes to Github. Github Actions will automatically publish the package
+- Install the latest version of the package in other repositories by running ```npm install @jlandis1/guessphrase-shared@latest```
