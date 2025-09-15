@@ -1,25 +1,40 @@
-/* To learn more about Typescript configuration file: https://www.typescriptlang.org/docs/handbook/tsconfig-json.html. */
+// Reference: https://www.totaltypescript.com/tsconfig-cheat-sheet#quickstart
 {
   "compilerOptions": {
-    "outDir": "./dist",
+    // Base options
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "target": "es2022",
+    "allowJs": true,
+    "resolveJsonModule": true,
+    "moduleDetection": "force",
+    "isolatedModules": true,
+
+    // Strictness
     "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+
+    // Personal strictness additions
     "noImplicitAny": true,
     "strictNullChecks": true,
     "strictFunctionTypes": true,
-    "noImplicitOverride": true,
     "alwaysStrict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
     "noFallthroughCasesInSwitch": true,
-    "skipLibCheck": true,
-    "esModuleInterop": true,
-    "moduleResolution": "nodenext",
-    "target": "ES2022",
-    "module": "nodenext",
-    "forceConsistentCasingInFileNames": true, 
-    "declaration": true
+
+    // Transpiling with typescript
+    "module": "NodeNext",
+    "outDir": "dist",
+
+    // Building for a library
+    "declaration": true,
+
+    // Not running in the DOM
+    "lib": ["es2022"]
   },
   "include": ["index.ts", "src/**/*"]
 }
