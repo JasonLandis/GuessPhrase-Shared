@@ -1,8 +1,7 @@
-import { ZodTypeAny } from 'zod';
-import { TRegisterSchema, TLoginSchema } from './src/auth.js';
-import { TPhraseSchema } from './src/phrase.js';
+export type { ZodTypeAny } from 'zod';
 
 export { registerSchema, loginSchema } from './src/auth.js';
-export type { ZodTypeAny };
-export type { TRegisterSchema, TLoginSchema }
-export type { TPhraseSchema }
+export type { TRegisterSchema, TLoginSchema } from './src/auth.js';
+
+export { phraseSchema } from './src/phrase.js';
+export type { TPhraseSchema } from './src/phrase.js';
