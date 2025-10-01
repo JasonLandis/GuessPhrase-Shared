@@ -11,4 +11,4 @@ export const phraseSchema = z.object({
   to_user: z.string().nullable(),
 });
 
-export type TPhraseObject = z.infer<typeof phraseSchema>;
+export type TPhraseSchema = z.infer<typeof phraseSchema>;
