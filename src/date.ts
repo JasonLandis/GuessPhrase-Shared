@@ -1,4 +1,4 @@
 export type TDateData = {
-    date: string;
-    status: 'SOLVED' | 'ATTEMPTED';
-}
+	date: string;
+	status: 'SOLVED' | 'ATTEMPTED';
+};
