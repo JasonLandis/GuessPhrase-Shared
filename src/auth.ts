@@ -19,7 +19,6 @@ export const registerSchema = z
 
 export type TRegisterSchema = z.infer<typeof registerSchema>;
 
-
 export const loginSchema = z.object({
 	username: z.string().min(1, 'Username is required').max(30, 'Username cannot be more than 30 characters'),
 	password: z.string().min(1, 'Password is required').max(128, 'Password cannot be more than 128 characters')
@@ -27,13 +26,11 @@ export const loginSchema = z.object({
 
 export type TLoginSchema = z.infer<typeof loginSchema>;
 
-
 export const emailSchema = z.object({
 	email: z.string().email('Email is invalid').max(320, 'Email cannot be more than 320 characters')
 });
 
 export type TEmailSchema = z.infer<typeof emailSchema>;
-
 
 export const resetPasswordSchema = z
 	.object({
