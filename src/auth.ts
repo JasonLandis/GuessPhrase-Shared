@@ -3,7 +3,11 @@ import { z } from 'zod';
 export const registerSchema = z
 	.object({
 		username: z.string().min(1, 'Username is required').max(30, 'Username cannot be more than 30 characters'),
-		email: z.string().email('Email is invalid').max(320, 'Email cannot be more than 320 characters'),
+		email: z
+			.string()
+			.email('Email is invalid')
+			.max(320, 'Email cannot be more than 320 characters')
+			.transform((val) => val.toLowerCase()),
 		password: z
 			.string()
 			.min(6, 'Password must be at least 6 characters')
@@ -27,7 +31,11 @@ export const loginSchema = z.object({
 export type TLoginSchema = z.infer<typeof loginSchema>;
 
 export const emailSchema = z.object({
-	email: z.string().email('Email is invalid').max(320, 'Email cannot be more than 320 characters')
+	email: z
+		.string()
+		.email('Email is invalid')
+		.max(320, 'Email cannot be more than 320 characters')
+		.transform((val) => val.toLowerCase())
 });
 
 export type TEmailSchema = z.infer<typeof emailSchema>;

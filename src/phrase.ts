@@ -12,3 +12,11 @@ export const phraseSchema = z.object({
 });
 
 export type TPhraseSchema = z.infer<typeof phraseSchema>;
+
+export const dateSchema = z.object({
+	date: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, {
+		message: 'Date must be in format YYYY-MM-DD'
+	})
+});
+
+export type TDateSchema = z.infer<typeof dateSchema>;
