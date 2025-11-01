@@ -1,9 +1,29 @@
 export type { ZodTypeAny } from 'zod';
 
-export { registerSchema, loginSchema, emailSchema, resetPasswordSchema } from './src/auth.js';
-export type { TRegisterSchema, TLoginSchema, TEmailSchema, TResetPasswordSchema } from './src/auth.js';
+export { usernameSchema, registerSchema, loginSchema, tokenSchema, emailSchema, resetPasswordSchema } from './src/auth.js';
+export type { TUsernameSchema, TRegisterSchema, TLoginSchema, TTokenSchema, TEmailSchema, TResetPasswordSchema } from './src/auth.js';
 
 export type { TDateData } from './src/date.js';
 
-export { phraseSchema, dateSchema } from './src/phrase.js';
-export type { TPhraseSchema, TDateSchema } from './src/phrase.js';
+export {
+    dateSchema,
+    dateUserSchema,
+    phraseIdSchema,
+    submitPhraseAttemptSchema,
+    createPhraseSchema,
+    updatePhraseSchema,
+    globalPhraseSchema,
+    userPhraseSchema,
+    wordsSchema
+} from './src/phrase.js';
+export type {
+    TDateSchema,
+    TDateUserSchema,
+    TPhraseIdSchema,
+    TSubmitPhraseAttemptSchema,
+    TCreatePhraseSchema,
+    TUpdatePhraseSchema,
+    TGlobalPhraseSchema,
+    TUserPhraseSchema,
+    TWordsSchema
+} from './src/phrase.js';
