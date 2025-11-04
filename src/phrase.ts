@@ -50,7 +50,8 @@ export type TSubmitPhraseAttemptSchema = z.infer<typeof submitPhraseAttemptSchem
 export const createPhraseSchema = z.object({
 	phrase: phrase,
 	hint: hint,
-	date: date
+	date: date,
+	to_user: username
 });
 
 export type TCreatePhraseSchema = z.infer<typeof createPhraseSchema>;
