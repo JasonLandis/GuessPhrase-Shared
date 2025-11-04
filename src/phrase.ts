@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { username } from './auth.js';
 
-const phrase_id = z.number();
+const phrase_id = z.coerce.number();
 const phrase = z.string().min(1, 'Phrase is required').max(255, 'Phrase cannot be more than 255 characters');
 const hint = z.string().max(255, 'Hint cannot be more than 255 characters').nullable();
 const date = z.string().regex(/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, {
