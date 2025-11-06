@@ -3,8 +3,6 @@ export type { ZodTypeAny } from 'zod';
 export { usernameSchema, registerSchema, loginSchema, tokenSchema, emailSchema, resetPasswordSchema } from './src/auth.js';
 export type { TUsernameSchema, TRegisterSchema, TLoginSchema, TTokenSchema, TEmailSchema, TResetPasswordSchema } from './src/auth.js';
 
-export type { TDateData } from './src/date.js';
-
 export {
     dateSchema,
     dateUserSchema,
