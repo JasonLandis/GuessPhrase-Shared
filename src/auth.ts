@@ -4,7 +4,7 @@ export const username = z.string().min(1, 'Username is required').max(30, 'Usern
 const email = z
 	.string()
 	.email('Email is invalid')
-	.max(320, 'Email cannot be more than 320 characters')
+	.max(254, 'Email cannot be more than 254 characters')
 	.transform((val) => val.toLowerCase());
 const password = z
 	.string()
