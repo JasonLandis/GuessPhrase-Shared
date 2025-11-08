@@ -1,6 +1,6 @@
 {
   "name": "@jlandis1/guessphrase-shared",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "type": "module",
   "description": "Shared library between Frontend and Backend for GuessPhrase",
   "main": "dist/index.js",
