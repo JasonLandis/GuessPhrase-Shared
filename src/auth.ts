@@ -15,7 +15,7 @@ const password = z
 const confirmPassword = z.string();
 const token = z.string().min(1, 'Token is required');
 
-// ----------------------------------------------------------------------
+// VALIDATION SCHEMAS
 
 export const usernameSchema = z.object({
 	username: username

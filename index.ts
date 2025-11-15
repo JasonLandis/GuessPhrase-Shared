@@ -10,8 +10,6 @@ export {
     submitPhraseAttemptSchema,
     createPhraseSchema,
     updatePhraseSchema,
-    globalPhraseSchema,
-    userPhraseSchema,
     wordsSchema
 } from './src/phrase.js';
 export type {
@@ -21,7 +19,8 @@ export type {
     TSubmitPhraseAttemptSchema,
     TCreatePhraseSchema,
     TUpdatePhraseSchema,
-    TGlobalPhraseSchema,
-    TUserPhraseSchema,
-    TWordsSchema
+    TWordsSchema,
+    TPhraseSchema,
 } from './src/phrase.js';
+
+export type { TUserStatsCollectionSchema, TUserStatsDateDataSchema } from './src/user.js';
