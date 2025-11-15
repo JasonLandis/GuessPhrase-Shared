@@ -1,12 +1,12 @@
 // NON-VALIDATION SCHEMAS
 
 export type TUserStatsCollectionSchema = {
-	phrases: Record<number | string, number>;
-	attempts: Record<number | string, number>;
-	solved_phrases: Record<number | string, number>;
-	percentage_phrases_solved: Record<number | string, number>;
-	average_attempts_for_solve: Record<number | string, number>;
-	date_data: Record<number | string, Record<string, TUserStatsDateDataSchema>>;
+	phrases: Record<string, number>;
+	attempts: Record<string, number>;
+	solved_phrases: Record<string, number>;
+	percentage_phrases_solved: Record<string, number>;
+	average_attempts_for_solve: Record<string, number>;
+	date_data: Record<string, Record<string, TUserStatsDateDataSchema>>;
 };
 
 export type TUserStatsDateDataSchema = {
