@@ -12,7 +12,7 @@ const password = z
 	.regex(/(?=.*\d)/, 'Password must contain a number')
 	.regex(/(?=.*[!@#$%^&*(),.?":{}|<>])/, 'Password must contain a special character')
 	.max(128, 'Password cannot be more than 128 characters');
-const confirmPassword = z.string();
+const confirm_password = z.string();
 const token = z.string().min(1, 'Token is required');
 
 // VALIDATION SCHEMAS
@@ -30,11 +30,11 @@ export const registerSchema = z
 		username: username,
 		email: email,
 		password: password,
-		confirmPassword: confirmPassword
+		confirm_password: confirm_password
 	})
-	.refine((data) => data.password === data.confirmPassword, {
+	.refine((data) => data.password === data.confirm_password, {
 		message: 'Passwords must match',
-		path: ['confirmPassword']
+		path: ['confirm_password']
 	});
 
 export type TRegisterSchema = z.infer<typeof registerSchema>;
@@ -70,11 +70,11 @@ export const resetPasswordSchema = z
 	.object({
 		token: token,
 		password: password,
-		confirmPassword: confirmPassword
+		confirm_password: confirm_password
 	})
-	.refine((data) => data.password === data.confirmPassword, {
+	.refine((data) => data.password === data.confirm_password, {
 		message: 'Passwords must match',
-		path: ['confirmPassword']
+		path: ['confirm_password']
 	});
 
 export type TResetPasswordSchema = z.infer<typeof resetPasswordSchema>;
