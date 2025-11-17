@@ -42,7 +42,7 @@ export type TRegisterSchema = z.infer<typeof registerSchema>;
 // ----------------------------------------------------------------------
 
 export const loginSchema = z.object({
-	username: username,
+	email: email,
 	password: password
 });
 
