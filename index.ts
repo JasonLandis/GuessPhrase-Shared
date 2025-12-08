@@ -24,4 +24,4 @@ export type {
     TPhraseSchema,
 } from './src/phrase.js';
 
-export type { TUserStatsCollectionSchema, TUserStatsDateDataSchema } from './src/user.js';
+export type { TUserStatsCollectionSchema, TUserStatsDateDataSchema, TUserPhraseManagementCollectionSchema, TUserPhraseManagementDateDataSchema } from './src/user.js';
