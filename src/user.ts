@@ -12,7 +12,7 @@ export type TUserStatsCollectionSchema = {
 export type TUserStatsDateDataSchema = {
 	date: string;
 	phrase: string;
-	creator: string | null;
+	creator?: string;
 	attempts: number;
 	solved: boolean;
 };
@@ -24,5 +24,5 @@ export type TUserPhraseManagementCollectionSchema = {
 export type TUserPhraseManagementDateDataSchema = {
 	phrase_id: number;
 	phrase: string;
-	hint: string | null;
+	hint?: string;
 };
