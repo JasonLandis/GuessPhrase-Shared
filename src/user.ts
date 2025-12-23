@@ -19,7 +19,7 @@ export type TUserStatsDateDataSchema = {
 
 export type TUserPhraseManagementCollectionSchema = {
 	phrases: Record<string, number>; // number of phrases
-	date_data: Record<string, Record<string, { complete: boolean; data: TUserPhraseManagementDateDataSchema[] }>>;
+	date_data: Record<string, Record<string, TUserPhraseManagementDateDataSchema[]>>;
 };
 
 export type TUserPhraseManagementDateDataSchema = {
