@@ -26,4 +26,5 @@ export type TUserPhraseManagementDateDataSchema = {
 	phrase_id: number;
 	phrase: string;
 	hint?: string;
+	creator: string;
 };
