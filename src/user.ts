@@ -18,7 +18,8 @@ export type TUserStatsDateDataSchema = {
 };
 
 export type TUserPhraseManagementCollectionSchema = {
-	date_data: Record<string, Record<string, TUserPhraseManagementDateDataSchema>>;
+	phrases: Record<string, number>; // number of phrases
+	date_data: Record<string, Record<string, { complete: boolean; data: TUserPhraseManagementDateDataSchema[] }>>;
 };
 
 export type TUserPhraseManagementDateDataSchema = {
