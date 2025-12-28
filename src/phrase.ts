@@ -11,7 +11,7 @@ const phrase = z.preprocess(
 		.regex(/^[A-Za-z]+( [A-Za-z]+)*$/, 'Only letters and single spaces are allowed')
 		.refine((v) => v.split(' ').every((word) => word.length <= 15), { message: 'Each word must be 15 characters or less' })
 );
-const hint = z.string().max(50, 'Hint cannot be more than 50 characters').nullable();
+const hint = z.string().max(200, 'Hint cannot be more than 200 characters').nullable();
 const date = z.string().regex(/^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, {
 	message: 'Date must be in format YYYY-MM-DD'
 });

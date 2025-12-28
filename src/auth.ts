@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-export const username = z.string().min(1, 'Username is required').max(30, 'Username cannot be more than 30 characters');
+export const username = z.string().min(1, 'Username is required').max(20, 'Username cannot be more than 20 characters');
 const email = z
 	.string()
 	.email('Email is invalid')
